@@ -1,0 +1,12 @@
+﻿venv/
+__pycache__/
+*.pyc
+.env
+*.log
+yamnet_cache/
+Machine_learning/Audio/*.wav
+Machine_learning/Xray/*.png
+Machine_learning/Xray/*.jpg
+Machine_learning/CT scan/*.jpg
+Machine_learning/CT scan/*.png
+Machine_learning/Questionaire/*.csv
